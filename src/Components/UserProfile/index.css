@@ -1,0 +1,8 @@
+.list{
+    list-style-type: none;
+}
+.image{
+    border-radius: 60px;
+    width: 100px;
+    height: 100px;
+}
